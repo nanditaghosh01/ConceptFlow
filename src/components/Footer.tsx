@@ -116,7 +116,7 @@ export const Footer: React.FC = () => {
             </a>
 
             <a 
-              href="https://www.linkedin.com/in/nandita-ghosh-828a96327/" 
+              href="https://www.linkedin.com/in/nanditaghosh29/" 
               target="_blank" 
               rel="noreferrer" 
               className="hover:text-[var(--text-accent)] transition-colors flex items-center gap-1.5 font-medium"
